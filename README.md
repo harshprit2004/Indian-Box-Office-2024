@@ -35,6 +35,17 @@ An interactive Power BI dashboard designed to analyze the Indian film industry's
 
 Open the file using Microsoft Power BI Desktop.
 
+## 📸 Dashboard Preview
+
+### Dashboard – Page 1
+![Dashboard 1](dashboard-1.png.png)
+
+### Dashboard – Page 2
+![Dashboard 2](dashboard-2.png.png)
+
+### Dashboard – Page 3
+![Dashboard 3](dashboard-3.png.png)
+
 ## 👨‍💻 Author
 Harshprit Singh 
 
