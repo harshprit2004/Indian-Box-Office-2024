@@ -1,2 +1,40 @@
-# Indian-Box-Office-2024
-Interactive Power BI dashboard analyzing Indian movie industry performance in 2024
+# 🎬 Indian Box Office 2024 – Power BI Dashboard
+
+## 📌 Project Overview
+An interactive Power BI dashboard designed to analyze the Indian film industry's box office performance in 2024.
+
+## 🎯 Project Objectives
+- Analyze worldwide box office collections.
+- Compare movie budgets and revenue.
+- Evaluate genre-wise and language-wise performance.
+- Explore actor and director contributions.
+- Analyze IMDb ratings and movie verdicts.
+
+## 📊 Key Analysis
+- Worldwide Box Office Collections
+- First-Day Collections
+- Genre-wise IMDb Ratings
+- Language-wise Performance
+- Director and Actor Analysis
+- Budget vs Worldwide Collections
+- OTT Platform Comparison
+- Movie Verdict Analysis
+
+## 🛠️ Tools & Technologies
+- Microsoft Power BI
+- DAX
+- Data Cleaning
+- Data Visualization
+
+## 📁 Dataset
+- 583 rows of cleaned movie data.
+- Data checked and prepared before visualization.
+
+## 📂 Project File
+`Indian Box Office_2024.pbix`
+
+Open the file using Microsoft Power BI Desktop.
+
+## 👨‍💻 Author
+Harshprit Singh 
+
